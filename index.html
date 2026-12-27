@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Dallas in January</title>
-<meta name="claude:search" content="A January 6–27, 2027 calendar of things to join in Dallas: group runs, group walks, volunteering, silent reading, Spanish language exchanges and free singing. Pick a day to see its events, filter by activity and search, add activities to a personal itinerary, which grays out others whose times overlap, check distances on that day’s map, and move the plan to another device with a code. Green calendar hero with coloured marks for each activity; an events guide, community calendar or schedule planner.">
-<meta name="description" content="Runs, walks, volunteering, silent reading, Spanish exchanges and free singing in Dallas, January 6–27, 2027. Plan each day and see what overlaps.">
+<meta name="claude:search" content="A January 6–27, 2027 calendar of things to join in Dallas: group runs, group walks, volunteering, silent reading, Spanish language exchanges, free singing, brewery yoga and trivia. Pick a day to see its events, filter by activity and search, add activities to a personal itinerary, which grays out others whose times overlap, check distances on that day’s map, and move the plan to another device with a code. Green calendar hero with coloured marks for each activity; an events guide, community calendar or schedule planner.">
+<meta name="description" content="Runs, walks, volunteering, silent reading, Spanish exchanges, free singing, yoga and trivia in Dallas, January 6–27, 2027. Plan each day and see what overlaps.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22512%22 height=%22512%22 viewBox=%220 0 512 512%22%3E%3Crect width=%22512%22 height=%22512%22 fill=%22%230f4a2f%22/%3E%3Crect x=%2292%22 y=%22116%22 width=%22328%22 height=%22304%22 rx=%2236%22 fill=%22%23fff%22/%3E%3Cpath d=%22M168 84V148M344 84V148%22 stroke=%22%23dff3a4%22 stroke-width=%2228%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%239fc3ad%22%3E%3Ccircle cx=%22164%22 cy=%22232%22 r=%2222%22/%3E%3Ccircle cx=%22256%22 cy=%22232%22 r=%2222%22/%3E%3Ccircle cx=%22348%22 cy=%22232%22 r=%2222%22/%3E%3Ccircle cx=%22164%22 cy=%22336%22 r=%2222%22/%3E%3Ccircle cx=%22348%22 cy=%22336%22 r=%2222%22/%3E%3C/g%3E%3Ccircle cx=%22256%22 cy=%22336%22 r=%2250%22 fill=%22%23f07a5a%22/%3E%3Cpath d=%22M233 337L250 354L281 320%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%2215%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0d1a14);--ink:light-dark(#12261c,#eaf3ea);--soft:light-dark(#4b6156,#a9beb1);--line:light-dark(#d5dfd6,#2a3f34);--tint:light-dark(#eef5e4,#15271e);--field:#0f4a2f;--lime:#dff3a4;
---run:light-dark(#c93a1e,#ff8a6e);--walk:light-dark(#6a3fb5,#bfa0ff);--hike:light-dark(#24783f,#7fd495);--vol:light-dark(#1360a8,#7fbcf5);--read:light-dark(#a02268,#f58dc4);--lang:light-dark(#8a5a00,#e8bb5a);--sing:light-dark(#0b7078,#6fd6dc)}
+--run:light-dark(#c93a1e,#ff8a6e);--walk:light-dark(#6a3fb5,#bfa0ff);--hike:light-dark(#24783f,#7fd495);--vol:light-dark(#1360a8,#7fbcf5);--read:light-dark(#a02268,#f58dc4);--lang:light-dark(#8a5a00,#e8bb5a);--sing:light-dark(#0b7078,#6fd6dc);--trivia:light-dark(#525c66,#bcc6cf)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
@@ -30,7 +30,7 @@ header p{margin:0 0 10px;max-width:46ch}
 .cal a:hover{background:var(--lime);color:#0f3322}
 .dots{display:flex;flex-wrap:wrap;gap:3px}.dots i{width:9px;height:9px;border-radius:50%;box-shadow:0 0 0 1px #0f4a2f}
 .key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:12px}.key span{display:flex;gap:6px;align-items:center}.key i{width:10px;height:10px;border-radius:50%}
-.c-run{background:#ff8a6e}.c-walk{background:#c9b0ff}.c-vol{background:#8cc6ff}.c-read{background:#ff9bd0}.c-lang{background:#f2cb70}.c-sing{background:#7de3e8}
+.c-run{background:#ff8a6e}.c-walk{background:#c9b0ff}.c-vol{background:#8cc6ff}.c-read{background:#ff9bd0}.c-lang{background:#f2cb70}.c-sing{background:#7de3e8}.c-yoga{background:#8fdc9f}.c-trivia{background:#e4e8ec}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
 .tools button{min-height:44px;padding:8px 15px;border:1.5px solid var(--line);background:none;border-radius:8px;cursor:pointer;font-weight:600}
 .tools button[aria-pressed=true]{background:var(--field);color:#fff;border-color:var(--field)}
@@ -43,7 +43,7 @@ h2{margin:0;font-size:26px;line-height:1.1;font-weight:800}h2 small{display:bloc
 .ev:first-child{padding-top:0}.ev time{font-weight:600}.ev a{font-weight:800;text-underline-offset:3px}
 .ev p{margin:2px 0 0;font-size:15px;color:var(--soft)}.ev .d{color:var(--ink);font-weight:600}
 .tag{font-size:14px;font-weight:600;white-space:nowrap}
-.t-run{color:var(--run)}.t-walk{color:var(--walk)}.t-vol{color:var(--vol)}.t-read{color:var(--read)}.t-lang{color:var(--lang)}.t-sing{color:var(--sing)}
+.t-run{color:var(--run)}.t-walk{color:var(--walk)}.t-vol{color:var(--vol)}.t-read{color:var(--read)}.t-lang{color:var(--lang)}.t-sing{color:var(--sing)}.t-yoga{color:var(--hike)}.t-trivia{color:var(--trivia)}
 .chk{color:var(--run);font-weight:600}
 .ev.off time,.ev.off a,.ev.off .tag,.ev.off p:not(.why){opacity:.42}.ev.off{background:light-dark(#ececec,#262a28)}.ev.off .tag,.ev.off .chk{color:inherit}
 .ev.on{background:light-dark(#e9f6c4,#24402f)}.ev.on,.ev.off{margin-inline:-12px;padding-inline:12px}.ev.on:first-child,.ev.off:first-child{padding-top:11px}
@@ -80,7 +80,7 @@ footer{background:var(--tint)}footer h2{margin-bottom:12px}footer ul{padding-lef
 @media(max-width:560px){.ev{grid-template-columns:minmax(0,1fr) auto}.ev>div{grid-column:1/-1;grid-row:2}.cal a{min-height:58px;padding:5px;font-size:17px}.dots i{width:7px;height:7px}footer ul{columns:1}}
 </style></head><body>
 <header class="band"><div class="in"><div><h1>Things to join in Dallas, January 6–27</h1>
-<p>Group runs, walks, volunteer shifts, silent reading, Spanish language exchanges and free singing. Plan one day at a time: add what you like, and anything that overlaps grays out.</p>
+<p>Group runs, walks, volunteer shifts, silent reading, Spanish language exchanges, free singing, yoga and trivia. Plan one day at a time: add what you like, and anything that overlaps grays out.</p>
 <p>Researched December 26, 2026. Items marked “confirm first” follow a usual schedule, or come from a listing the organizer didn’t post.</p></div>
 <div><nav class="cal" id="cal" aria-label="Jump to a date"></nav><div class="key" id="key"></div></div></div></header>
 <main class="band"><div class="in">
@@ -104,14 +104,14 @@ footer{background:var(--tint)}footer h2{margin-bottom:12px}footer ul{padding-lef
 </ul></div></footer>
 <script>
 {
-const C={run:'Run',walk:'Group walk',vol:'Volunteer',read:'Quiet reading',lang:'Spanish exchange',sing:'Singing'};
-const M='https://www.meetup.com/',G='https://grass.camp/en-US/blog/best-run-clubs-dallas-meet-people',TR='https://www.audubon.org/trinity-river',DW='https://www.audubon.org/dogwood-canyon';
+const C={run:'Run',walk:'Group walk',vol:'Volunteer',read:'Quiet reading',lang:'Spanish exchange',sing:'Singing',yoga:'Yoga',trivia:'Trivia'};
+const M='https://www.meetup.com/',WB='https://www.westlakebeer.com/events/',G='https://grass.camp/en-US/blog/best-run-clubs-dallas-meet-people',TR='https://www.audubon.org/trinity-river',DW='https://www.audubon.org/dogwood-canyon';
 // category, dates, sort hour, time, title, place, note, link, confirm first, outside Dallas
 const E=[
-['run',[11,18,25],18.5,'6:30 pm','Braindead Running','Westlake Brewing, 2816 Commerce St, Deep Ellum','Free. Runners, joggers and walkers of every pace; dogs welcome.',G,1],
+['run',[11,18,25],18.5,'6:30 pm','Braindead Running','Westlake Brewing, 2816 Commerce St, Deep Ellum','Free. Runners, joggers and walkers of every pace; dogs welcome.',WB],
 ['run',[11,18,25],19,'7:00 pm','Monday Runday on the Katy Trail','Caboose by Katy Trail Ice House, 3127 Routh St','Most people run 3–4 miles, then meet for food and drinks.',M+'the-jog-blog-running-group/events/'],
 ['run',[12,19,26],19,'7:00 pm','November Project: Tuesdays at the Trinity','Ronald Kirk Pedestrian Bridge','Free. Run or walk 2–4 miles. Third-Tuesday plans can differ.','https://november-project.com/dallas-tx/',1],
-['run',[6,13,20,27],18.5,'6:30 pm','Westlake Brewing social run','2816 Commerce St, Deep Ellum','Free, all paces, out and back on Swiss Avenue. Trivia afterward.',M+'the-jog-blog-running-group/events/'],
+['run',[6,13,20,27],18.5,'6:30 pm','Westlake Brewing social run','2816 Commerce St, Deep Ellum','Free, all paces, out and back on Swiss Avenue. Trivia at 7:30.',WB],
 ['run',[6,13,20,27],18.75,'6:45 pm','KAIROS Run Club','2350 N Beckley Ave','Free, about 75 minutes. All paces, no one left behind.',G,1],
 ['run',[6,20],18.5,'6:30 pm','Fleet Feet Mockingbird social run','5400 E Mockingbird Ln','First and third Wednesdays. Easy 3–5 miles to the Katy Trail.',G,1],
 ['run',[7,14,21],18.5,'6:30 pm','Pint Striders','Bar W, 2926 Maple Ave','3–7 miles on the Katy Trail, 6- to 13-minute miles.',M+'the-jog-blog-running-group/events/',1],
@@ -156,10 +156,13 @@ const E=[
 ['sing',[6,20],18,'6:00–8:00 pm','Acoustic Jam at the Library','Timberglen Branch Library, 18505 Midway Rd','Free, for adults. Bring an acoustic instrument to play and sing, or just come and listen.','https://dallaslibrary.librarymarket.com/event/acoustic-jam-library-555486'],
 ['sing',[16],13.5,'1:30–4:30 pm','Acoustic Open Jam','Audelia Road Branch Library, 10045 Audelia Rd','Free, for adults. All skill levels; bring an instrument or listen. Register by 10:30 am that day.','https://dallaslibrary.librarymarket.com/event/acoustic-open-jam-547793'],
 ['sing',[21],18,'6:00–7:30 pm','Karaoke Night at the library','Martin Luther King Jr. Branch Library, 2922 Martin Luther King Jr Blvd','Free and family-friendly. Register by 4 pm that day.','https://dallaslibrary.librarymarket.com/event/karaoke-night-544877'],
-['sing',[27],18,'6:00–7:00 pm','Bilingual Karaoke','North Oak Cliff Branch Library, 302 W Tenth St','Free, for adults. Sing favorites from Selena, Vicente Fernández and more. No experience needed.','https://dallaslibrary.librarymarket.com/event/bilingual-karaoke-553201']
+['sing',[27],18,'6:00–7:00 pm','Bilingual Karaoke','North Oak Cliff Branch Library, 302 W Tenth St','Free, for adults. Sing favorites from Selena, Vicente Fernández and more. No experience needed.','https://dallaslibrary.librarymarket.com/event/bilingual-karaoke-553201'],
+['yoga',[9,16,23],10,'10:00 am','Saturday brewery yoga','Westlake Brewing, 2816 Commerce St, Deep Ellum','Free, all levels. Space is limited, so book a spot at yoga.westlake.beer. Bring a mat and towel. Doors open at 9:45, and tips for the instructor are welcome.',WB],
+['yoga',[10,17,24],11,'11:00 am','Sunday brewery yoga','Westlake Brewing, 2816 Commerce St, Deep Ellum','Free, beginners welcome, normally indoors. Bring a mat and towel if you can. Doors open at 10:45.',WB],
+['trivia',[6,13,20,27],19.5,'7:30 pm','Westlake Brewing trivia night','Westlake Brewing, 2816 Commerce St, Deep Ellum','Casual, with teams of up to 10 and prizes for the top teams. You can do the 6:30 social run first.',WB]
 ].map(([c,d,h,t,n,p,x,u,k,o])=>({c,d,h,t,n,p,x,u,k,o}));
 // Hours to assume when an event lists no end time: by type, then by name
-const EST={run:1.25,walk:1.5,vol:3,read:1.5,lang:2,sing:2},LONG={'Oak Cliff Run Crew long run':2.5,'Dallas Ramp Project':4.5};
+const EST={run:1.25,walk:1.5,vol:3,read:1.5,lang:2,sing:2,yoga:1,trivia:1.5},LONG={'Westlake Brewing social run':1,'Oak Cliff Run Crew long run':2.5,'Dallas Ramp Project':4.5};
 for(const e of E){const m=e.t.match(/–(?:(noon)|(\d+):(\d+) (am|pm))/);
  e.any=false; // set true for an event with no fixed slot, so it never blocks anything
  e.est=!m;e.end=m?(m[1]?12:m[2]%12+m[3]/60+(m[4]=='pm'?12:0)):e.h+(LONG[e.n]||EST[e.c])}

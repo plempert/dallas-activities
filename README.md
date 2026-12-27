@@ -1,6 +1,6 @@
 # Dallas in January
 
-Things to join in Dallas, January 6–27, 2027: group runs, walks, volunteering, silent reading, Spanish language exchanges and free singing.
+Things to join in Dallas, January 6–27, 2027: group runs, walks, volunteering, silent reading, Spanish language exchanges, free singing, yoga and trivia.
 
 - Plan one day at a time. Events that overlap your picks gray out.
 - See each day's events on a map, with distances from your picks.
