@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Dallas in January</title>
-<meta name="claude:search" content="A January 6–27, 2027 calendar of things to join in Dallas: group runs, group walks, volunteering, silent reading, Spanish language exchanges, free singing, brewery yoga and trivia. Pick a day to see its events, filter by activity and search, add activities to a personal itinerary, which grays out others whose times overlap, check distances on that day’s map, and move the plan to another device with a code. Green calendar hero with coloured marks for each activity; an events guide, community calendar or schedule planner.">
+<meta name="claude:search" content="A January 6–27, 2027 calendar of things to join in Dallas: group runs, group walks, volunteering, silent reading, Spanish language exchanges, free singing, brewery yoga and trivia. Pick a day to see its events, filter by activity and search, add activities to a personal itinerary, which grays out others whose times overlap, check distances on that day’s map, and move the plan to another device with a code. Also has a checklist of places to see, with full trail paths on a map. Green calendar hero with coloured marks for each activity; an events guide, community calendar or schedule planner.">
 <meta name="description" content="Runs, walks, volunteering, silent reading, Spanish exchanges, free singing, yoga and trivia in Dallas, January 6–27, 2027. Plan each day and see what overlaps.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22512%22 height=%22512%22 viewBox=%220 0 512 512%22%3E%3Crect width=%22512%22 height=%22512%22 fill=%22%230f4a2f%22/%3E%3Crect x=%2292%22 y=%22116%22 width=%22328%22 height=%22304%22 rx=%2236%22 fill=%22%23fff%22/%3E%3Cpath d=%22M168 84V148M344 84V148%22 stroke=%22%23dff3a4%22 stroke-width=%2228%22 stroke-linecap=%22round%22/%3E%3Cg fill=%22%239fc3ad%22%3E%3Ccircle cx=%22164%22 cy=%22232%22 r=%2222%22/%3E%3Ccircle cx=%22256%22 cy=%22232%22 r=%2222%22/%3E%3Ccircle cx=%22348%22 cy=%22232%22 r=%2222%22/%3E%3Ccircle cx=%22164%22 cy=%22336%22 r=%2222%22/%3E%3Ccircle cx=%22348%22 cy=%22336%22 r=%2222%22/%3E%3C/g%3E%3Ccircle cx=%22256%22 cy=%22336%22 r=%2250%22 fill=%22%23f07a5a%22/%3E%3Cpath d=%22M233 337L250 354L281 320%22 fill=%22none%22 stroke=%22%23fff%22 stroke-width=%2215%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -73,6 +73,10 @@ h2{margin:0;font-size:26px;line-height:1.1;font-weight:800}h2 small{display:bloc
 .mapbtns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.mapbtns button{min-width:44px}.mapnote{font-size:15px;color:var(--soft);margin:8px 0}
 .mapsel{border-left:0;padding:4px 0 8px;border-bottom:1px solid var(--line)}.mapsel .it{padding:8px 0}.mapsel p{margin:2px 0}
 .ev p.far{color:var(--ink)}
+.dmap .trail{fill:none;stroke:light-dark(#1f8a3f,#6fdc8b);stroke-width:3.5;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}.dmap .trail.cur{stroke-width:6}.endpin{background:var(--lime);display:flex;align-items:center;pointer-events:none}
+.pl{padding:12px 0;border-bottom:1px solid var(--line)}.pl:first-child{padding-top:0}.pl label{display:flex;gap:12px;align-items:center;min-height:44px;font-size:18px;font-weight:800;cursor:pointer}.pl input{flex:none;width:24px;height:24px;accent-color:#24783f}
+.pl p{margin:2px 0 0 36px;font-size:15px;color:var(--soft);max-width:68ch}.pl .d,.mapsel .d{color:var(--ink);font-weight:600}.pl.done label span{text-decoration:line-through;color:var(--soft)}
+.go{display:flex;flex-wrap:wrap;gap:2px 18px;align-items:center}.go a,.go button{display:inline-flex;align-items:center;min-height:44px;color:var(--hike);font-weight:600;text-underline-offset:3px}.go button{border:0;background:none;padding:0;text-decoration:underline;cursor:pointer}
 h3{font-size:18px;margin:22px 0 14px}
 .none{color:var(--soft);margin:0}
 footer{background:var(--tint)}footer h2{margin-bottom:12px}footer ul{padding-left:20px;margin:0;columns:2;column-gap:40px}footer li{break-inside:avoid;margin-bottom:10px}
@@ -80,12 +84,14 @@ footer{background:var(--tint)}footer h2{margin-bottom:12px}footer ul{padding-lef
 @media(max-width:560px){.ev{grid-template-columns:minmax(0,1fr) auto}.ev>div{grid-column:1/-1;grid-row:2}.cal a{min-height:58px;padding:5px;font-size:17px}.dots i{width:7px;height:7px}footer ul{columns:1}}
 </style></head><body>
 <header class="band"><div class="in"><div><h1>Things to join in Dallas, January 6–27</h1>
-<p>Group runs, walks, volunteer shifts, silent reading, Spanish language exchanges, free singing, yoga and trivia. Plan one day at a time: add what you like, and anything that overlaps grays out.</p>
+<p>Group runs, walks, volunteer shifts, silent reading, Spanish language exchanges, free singing, yoga and trivia. Plan one day at a time: add what you like, and anything that overlaps grays out. “Places to see” is a checklist of trails, neighborhoods and sights, with a map.</p>
 <p>Researched December 26, 2026. Items marked “confirm first” follow a usual schedule, or come from a listing the organizer didn’t post.</p></div>
 <div><nav class="cal" id="cal" aria-label="Jump to a date"></nav><div class="key" id="key"></div></div></div></header>
 <main class="band"><div class="in">
-<div class="tools" role="group" aria-label="View"><button id="v-date" aria-pressed="true">Plan a day</button><button id="v-plan" aria-pressed="false">My plan</button><button id="v-today" aria-pressed="false">My plan for today</button><input id="q" type="search" placeholder="Search, e.g. Katy Trail or cleanup" aria-label="Search activities"></div>
+<div class="tools" role="group" aria-label="View"><button id="v-date" aria-pressed="true">Plan a day</button><button id="v-plan" aria-pressed="false">My plan</button><button id="v-today" aria-pressed="false">My plan for today</button><button id="v-places" aria-pressed="false">Places to see</button><input id="q" type="search" placeholder="Search, e.g. Katy Trail or cleanup" aria-label="Search activities"></div>
 <div class="tools" id="cats" role="group" aria-label="Activity type"></div>
+<div class="tools" id="pcats" role="group" aria-label="Type of place" hidden></div>
+<div class="tools" id="todo-row" hidden><label for="todo"><input id="todo" type="checkbox"> Hide places I’ve visited</label></div>
 <div class="tools" id="near-row"><label for="near"><input id="near" type="checkbox"> Hide places outside Dallas</label></div>
 <div class="tools" id="plan-tools" hidden><button id="export" aria-expanded="false">Export my plan</button><button id="import" aria-expanded="false">Import a plan</button></div>
 <div class="xfer" id="ex-box" hidden><label for="ex-code">Your plan code</label><p>Send this code to your other device, open this page there, then choose “My plan” and “Import a plan”.</p><textarea id="ex-code" rows="3" readonly></textarea><div class="pick"><button id="ex-copy">Copy code</button></div></div>
@@ -98,7 +104,8 @@ footer{background:var(--tint)}footer h2{margin-bottom:12px}footer ul{padding-lef
 <footer class="band"><div class="in"><h2>Before you go</h2><ul>
 <li><b>Walking North Dallas</b> adds free walks often, usually only a week or two ahead. You need to <a href="https://www.meetup.com/walking-north-dallas/">join its Meetup group</a>.</li>
 <li><b>Your plan</b> is saved only in this browser on this device. To move it, use “Export my plan” here and “Import a plan” on the other device. Many events list no end time, so “about” marks an estimate. Travel time isn’t included in overlaps.</li>
-<li><b>Maps</b> show straight-line distances. Highways and lakes come from the US Census Bureau; streets, rail lines, most neighborhoods and some locations are © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</li>
+<li><b>Places to see</b> also saves your check marks only in this browser. Some places change their hours or close for repairs, so check before a long trip.</li>
+<li><b>Maps</b> show straight-line distances. Highways and lakes come from the US Census Bureau; streets, trails, rail lines, most neighborhoods and some locations are © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</li>
 <li><b>January 18 is Martin Luther King Jr. Day.</b> Weekly groups may skip it.</li>
 <li><b>It will be dark</b> for the weeknight runs and the early Friday one. Bring a light and something reflective.</li>
 </ul></div></footer>
@@ -169,7 +176,7 @@ for(const e of E){const m=e.t.match(/–(?:(noon)|(\d+):(\d+) (am|pm))/);
  e.est=!m;e.end=m?(m[1]?12:m[2]%12+m[3]/60+(m[4]=='pm'?12:0)):e.h+(LONG[e.n]||EST[e.c])}
 const W=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],dow=d=>new Date(2027,0,d).getDay(),days=Array.from({length:22},(_,i)=>i+6),$=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const S={v:'date',c:'all',q:'',near:false,d:6,nomap:false}; // d: day shown
+const S={v:'date',c:'all',q:'',near:false,d:6,nomap:false,pc:'all',todo:false}; // d: day shown
 $('key').innerHTML=Object.keys(C).map(c=>`<span><i class="c-${c}"></i>${C[c]}</span>`).join('');
 $('cal').innerHTML=[1,2,3,4,5,6,0].map(i=>`<b>${W[i].slice(0,3)}</b>`).join('')+'<span></span><span></span>'+days.map(d=>{const cs=Object.keys(C).filter(c=>E.some(e=>e.c==c&&e.d.includes(d)));return`<a href="#jan-${d}" aria-label="${W[dow(d)]}, January ${d}: ${cs.map(c=>C[c]).join(', ')}">${d}<span class="dots">${cs.map(c=>`<i class="c-${c}"></i>`).join('')}</span></a>`}).join('');
 $('cats').innerHTML=[['all','Everything'],...Object.entries(C)].map(([k,n])=>`<button data-c="${k}" id="c-${k}" aria-pressed="${k=='all'}">${n}</button>`).join('');
@@ -208,19 +215,14 @@ const far=(e,d)=>{const o=mine(d).filter(o=>o!=e&&dist(e,o)!=null);return o.leng
 const mapTog=(d,ev)=>ev.some(e=>e.g)||mine(d).some(e=>e.g)?`<div class="maptog"><button data-map="${d}" aria-expanded="${!S.nomap}">${S.nomap?'Show map':'Hide map'}</button></div>${S.nomap?'':`<div class="mappane" data-d="${d}"></div>`}`:'';
 const mini=d=>{const m=mine(d);return m.length?`<div class="mini"><h3>Your plan for this day</h3><ol>${m.map((e,i)=>`<li>${i?gap(m[i-1],e):''}<b>${esc(span(e))}</b> ${esc(e.n)}</li>`).join('')}</ol></div>`:''};
 const mapEvents=d=>S.v=='date'?E.filter(e=>e.d.includes(d)&&(P.has(id(e,d))||hit(e))):mine(d);
-const fit=(v,pts,w,h)=>{const x=pts.map(p=>p[0]),y=pts.map(p=>p[1]),a=Math.min(...x),b=Math.max(...x),c=Math.min(...y),e=Math.max(...y);
- v.x=(a+b)/2;v.y=(c+e)/2;v.z=Math.min((w-80)/Math.max(b-a,6),(h-80)/Math.max(e-c,6))};
-const paint=(el,how)=>{const d=+el.dataset.d,v=MV[d]||(MV[d]={}),ev=mapEvents(d),on=ev.filter(e=>e.g),no=ev.filter(e=>!e.g),m=mine(d),w=el.clientWidth-2,h=w<500?340:420;
- if(!on.length){el.innerHTML=ev.length?'<p class="mapnote">No exact location to map yet.</p>':'';return}
- const key=w+(S.v=='date'?'date':'plan:'+m.map(e=>e.n));
- // start on the Dallas area plus anything picked, so one faraway event doesn't shrink the rest
- if(how=='all'||v.x==null||v.key!=key){const c=on.filter(e=>how=='all'||P.has(id(e,d))||Math.hypot(...e.g)<18);fit(v,(c.length?c:on).map(e=>e.g),w,h);v.key=key}
- const px=g=>[(g[0]-v.x)*v.z+w/2,(g[1]-v.y)*v.z+h/2],inside=([x,y])=>x>0&&x<w&&y>0&&y<h;
- const pins=[];for(const e of[...on].sort((a,b)=>P.has(id(b,d))-P.has(id(a,d))||a.h-b.h)){const q=px(e.g),c=pins.find(c=>Math.hypot(c.q[0]-q[0],c.q[1]-q[1])<26);c?c.ev.push(e):pins.push({q,ev:[e]})}
- const sel=pins.find(c=>c.ev.some(e=>e.n==v.sel)),out=on.filter(e=>!inside(px(e.g))).length,rt=m.filter(e=>e.g).map(e=>px(e.g).map(n=>n.toFixed(1)).join(' '));
+const fit=(v,pts,w,h,least=6)=>{ // least: smallest width to show, in miles
+ const x=pts.map(p=>p[0]),y=pts.map(p=>p[1]),a=Math.min(...x),b=Math.max(...x),c=Math.min(...y),e=Math.max(...y);
+ v.x=(a+b)/2;v.y=(c+e)/2;v.z=Math.min((w-80)/Math.max(b-a,least),(h-80)/Math.max(e-c,least))};
+// Everything under the pins: water, roads, rail and names. qs: pins that names must not cover
+const layers=(v,w,h,qs)=>{const px=g=>[(g[0]-v.x)*v.z+w/2,(g[1]-v.y)*v.z+h/2],inside=([x,y])=>x>0&&x<w&&y>0&&y<h;
  const bar=[20,10,5,2,1,.5,.2].find(n=>n*v.z<w/3)||.1;
  // names go on in order of importance, and one that would cover a pin or another name moves or is left off
- const box=pins.filter(c=>inside(c.q)).map(({q:[x,y]})=>[x-18,y-18,x+18,y+18]).concat([[0,h-36,bar*v.z+24,h]]),txt=[];
+ const box=qs.map(([x,y])=>[x-18,y-18,x+18,y+18]).concat([[0,h-36,bar*v.z+24,h]]),txt=[];
  const put=(n,[x,y],c,at)=>{const W=n.length*(c=='hd'||c=='city'?6.9:5.9)/2+3;for(const o of at){const b=[x-W,y+o-11,x+W,y+o+4];if(b[0]<2||b[2]>w-2||b[1]<2||b[3]>h-2||box.some(k=>b[0]<k[2]&&b[2]>k[0]&&b[1]<k[3]&&b[3]>k[1]))continue;box.push(b);txt.push(`<text class="${c}" x="${x.toFixed(1)}" y="${(y+o).toFixed(1)}">${esc(n)}</text>`);return true}return false};
  const near=[4,-16,26];
  for(const[n,x,y]of CT)put(n,px([x,y]),'city',near);
@@ -231,12 +233,85 @@ const paint=(el,how)=>{const d=+el.dataset.d,v=MV[d]||(MV[d]={}),ev=mapEvents(d)
  if(v.z>=45)for(const[n,q]of stops)put(n,q,'sn',[-8,17]);
  if(v.z>=38)for(const[n,p]of ST){const c=[];for(let i=0;i<p.length;i+=2){const q=px([p[i],p[i+1]]);if(inside(q))c.push(q)}c.sort((a,b)=>Math.hypot(a[0]-w/2,a[1]-h/2)-Math.hypot(b[0]-w/2,b[1]-h/2));c.some(q=>put(n,q,'st',[4]))}
  const T=k=>`transform="translate(${w/2-v.x*v.z} ${h/2-v.y*v.z}) scale(${v.z/k})"`;
- el.innerHTML=`<div class="dmap" style="height:${h}px"><svg width="${w}" height="${h}" aria-hidden="true"><use href="#g-w" class="w" ${T(25)}/>${v.z>=11?`<use href="#g-s" class="s" ${T(100)}/>`:''}<use href="#g-r" class="r" ${T(25)}/><use href="#g-t" class="t" ${T(100)}/>${stops.map(([,[x,y]])=>`<circle class="stop" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${v.z<25?2:3.5}"/>`).join('')}${txt.join('')}${rt.length>1?`<path class="route" d="M${rt.join('L')}"/>`:''}<path class="bar2" d="M12 ${h-12}h${bar*v.z}"/><text style="text-anchor:start" x="12" y="${h-18}">${bar} mile${bar==1?'':'s'}</text></svg>${pins.filter(c=>inside(c.q)).map(c=>{const k=c.ev.filter(e=>P.has(id(e,d))).map(e=>m.indexOf(e)+1).sort((a,b)=>a-b),cs=new Set(c.ev.map(e=>e.c)),gray=!k.length&&c.ev.every(e=>clash(e,d).length);
+ return{base:`<use href="#g-w" class="w" ${T(25)}/>${v.z>=11?`<use href="#g-s" class="s" ${T(100)}/>`:''}<use href="#g-r" class="r" ${T(25)}/><use href="#g-t" class="t" ${T(100)}/>${stops.map(([,[x,y]])=>`<circle class="stop" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${v.z<25?2:3.5}"/>`).join('')}`,names:txt.join(''),scale:`<path class="bar2" d="M12 ${h-12}h${bar*v.z}"/><text style="text-anchor:start" x="12" y="${h-18}">${bar} mile${bar==1?'':'s'}</text>`}};
+const paint=(el,how)=>{const d=+el.dataset.d,v=MV[d]||(MV[d]={}),ev=mapEvents(d),on=ev.filter(e=>e.g),no=ev.filter(e=>!e.g),m=mine(d),w=el.clientWidth-2,h=w<500?340:420;
+ if(!on.length){el.innerHTML=ev.length?'<p class="mapnote">No exact location to map yet.</p>':'';return}
+ const key=w+(S.v=='date'?'date':'plan:'+m.map(e=>e.n));
+ // start on the Dallas area plus anything picked, so one faraway event doesn't shrink the rest
+ if(how=='all'||v.x==null||v.key!=key){const c=on.filter(e=>how=='all'||P.has(id(e,d))||Math.hypot(...e.g)<18);fit(v,(c.length?c:on).map(e=>e.g),w,h);v.key=key}
+ const px=g=>[(g[0]-v.x)*v.z+w/2,(g[1]-v.y)*v.z+h/2],inside=([x,y])=>x>0&&x<w&&y>0&&y<h;
+ const pins=[];for(const e of[...on].sort((a,b)=>P.has(id(b,d))-P.has(id(a,d))||a.h-b.h)){const q=px(e.g),c=pins.find(c=>Math.hypot(c.q[0]-q[0],c.q[1]-q[1])<26);c?c.ev.push(e):pins.push({q,ev:[e]})}
+ const sel=pins.find(c=>c.ev.some(e=>e.n==v.sel)),out=on.filter(e=>!inside(px(e.g))).length,rt=m.filter(e=>e.g).map(e=>px(e.g).map(n=>n.toFixed(1)).join(' '));
+ const L=layers(v,w,h,pins.filter(c=>inside(c.q)).map(c=>c.q));
+ el.innerHTML=`<div class="dmap" style="height:${h}px"><svg width="${w}" height="${h}" aria-hidden="true">${L.base}${L.names}${rt.length>1?`<path class="route" d="M${rt.join('L')}"/>`:''}${L.scale}</svg>${pins.filter(c=>inside(c.q)).map(c=>{const k=c.ev.filter(e=>P.has(id(e,d))).map(e=>m.indexOf(e)+1).sort((a,b)=>a-b),cs=new Set(c.ev.map(e=>e.c)),gray=!k.length&&c.ev.every(e=>clash(e,d).length);
   return`<button class="pin ${k.length?'mine':gray?'gray':cs.size==1?'c-'+c.ev[0].c:'mix'}" style="left:${c.q[0].toFixed(1)}px;top:${c.q[1].toFixed(1)}px" data-pin="${esc(c.ev[0].n)}" aria-pressed="${c==sel}" aria-label="${k.length?'In your plan: ':''}${esc(c.ev.map(e=>e.n).join(', '))}">${k.length?k.join('+'):c.ev.length>1?'×'+c.ev.length:''}</button>`}).join('')}</div>
  <div class="mapbtns"><button data-z="1.6" aria-label="Zoom in">+</button><button data-z="0.625" aria-label="Zoom out">−</button><button data-z="all">Show all places</button></div>
  ${sel?`<div class="mapsel">${sel.ev.map(e=>{const k=pick(e,d);return`<div class="it"><p><b>${esc(e.n)}</b></p><p>${esc(span(e))}, ${esc(e.p)}${e.ap?' (approximate spot)':''}</p>${far(e,d)}${k.why}<div class="pick">${k.b}</div></div>`}).join('')}</div>`:''}
  <p class="mapnote">${m.some(e=>e.g)?'Numbered pins are your plan, in time order. ':''}${sel?'':'Press a pin to see what’s there. '}${out?`${out} ${out==1?'activity is':'activities are'} outside this view. `:''}Blue lines are rail and streetcars, with a dot at each station. Zoom in for street and station names. Distances are straight lines, so the trip is longer.${no.length?` Not on the map: ${no.map(e=>esc(e.n)).join(', ')}.`:''}</p>`};
-const paintAll=()=>document.querySelectorAll('.mappane').forEach(e=>paint(e));
+
+// Places to see: type, name, where (or where a trail starts), why, and for trails the end, length, end names and path
+const PC={trail:'Trails and lakes',hood:'Neighborhoods',busy:'Busy streets',sight:'Parks and sights',far:'Worth the trip'},PK={trail:'yoga',hood:'walk',busy:'run',sight:'sing',far:'lang'};
+const SC=['Beckley','Greenbriar','Oakenwald','Bishop Arts','6th Street'],at=g=>[(g[1]+96.8)*58.1,(32.8-g[0])*69];
+const PL=[
+["trail","Katy Trail",[32.79189,-96.81041],"The city's favorite walk: a shaded old rail line from near the arena up through Uptown to Knox and beyond. Busy and well used, so it's an easy one alone.",{"e":[32.83243,-96.78136],"m":"3.5 miles one way","a":"By American Airlines Center","b":"Near SMU/Mockingbird station","t":"M13 -92l2 -4M-44 -9l1 -1M-43 -9l1 1M15 -93l0 0M43 -155l-1 -1M101 -217l0 2M-10 -52l-1 0 -3 4 -1 -1M-75 37l2 3M101 -215l7 -9M-60 56l-18 -26 0 -8 2 -6 26 -21 20 -11 6 -6 20 -47 17 -23 29 -63 58 -61"}],
+["trail","Santa Fe Trail",[32.78641,-96.7751],"Runs from near Deep Ellum through East Dallas to White Rock Lake, so you can walk to the lake and see neighborhoods on the way.",{"e":[32.81268,-96.73174],"m":"About 4.5 miles one way","a":"East of Deep Ellum","b":"South end of White Rock Lake","t":"M386 -48l-2 2M387 -50l-1 3M252 17l1 0M258 12l-1 -1M317 -56l-1 -1M355 -66l2 -2M195 74l0 0M416 -69l-2 0M177 104l-1 -1M397 -88l7 -9 6 -3M145 94l56 16M176 103l18 -28 101 -99 14 -24 9 -9 26 -10 12 -1 7 1 13 8 21 23 18 8 4 -24 -10 -56"}],
+["trail","White Rock Lake loop",[32.84925,-96.72657],"The classic Dallas lake loop, with skyline views, pelicans in winter and old stone boathouses. Walk a stretch out and back if the full loop is too much.",{"m":"About 9.5 miles around","a":"North end, on the lake trail","t":"M509 -227l-5 3M398 -164l1 -4M398 -167l1 0M394 -218l0 -1M468 -130l0 -1M488 -198l1 0M404 -176l5 2M411 -174l4 -2 -3 -8 -1 -10M450 -355l1 4 4 -2 9 2 8 0 9 4 5 9 -1 14 2 0 2 -4 3 0 0 10 -5 7 -6 4 -4 10 4 4 17 6 2 5 -2 12 2 10 15 4 5 -3 10 -14 6 0 5 6 -1 15 -10 19 -4 2 -9 -1 -7 7 -3 7 -3 -6 -7 3 -9 -1 -9 7 0 11 11 7 1 6 -5 14 -12 14 -13 9 3 17 6 11M471 -128l-6 10 -6 6 -13 7 -22 14 -2 -10 6 -6 5 -1 1 -3 -35 -57 1 -5 11 -18 0 -7 -5 -16 -12 -5 4 -8 1 -11 8 2 4 5 8 -3 18 -12 8 -15 -3 -5 -12 3 -7 0 -11 -8 -4 -6 -1 -24 14 -17 -1 -4 -11 -7 -5 -11 1 -8 3 -2 6 1 6 7 9 3 3 -5 1 -10 17 -1 1 -3"}],
+["trail","Trinity Skyline Trail",[32.7799,-96.827],"Wide open river floodplain with the best skyline views in town. There is little shade or shelter, so go in daylight and turn back when you like: the far end is a long way from rail. A shorter paved stretch also runs southeast from the start.",{"e":[32.81034,-96.90662],"m":"About 6.5 miles one way","a":"Felix Lozada Gateway, near Trinity Groves","b":"West end, toward Irving","t":"M-185 73l1 6M-179 82l20 11 3 -14 1 -2 4 2 -3 18 12 14 13 21 11 -5 9 14 -12 11M-119 125l1 2M-109 141l1 2M36 343l-7 -5 -9 0 -9 -7 -37 -31 -22 -23M-41 295l-2 -7 9 5M-119 162l5 8 14 -4 8 9 -2 -9 2 -2M-130 177l2 2 2 -6 8 37 8 19 21 20 22 10M-134 139l-9 4 -8 -6 0 4M-126 173l6 -3 -5 -7 -4 -14 -7 -12 -2 -8 -14 -22 -11 -10 -12 -7 -14 13 -4 -2 13 -14 -21 -11 -4 -1 1 -9M-200 63l3 -5 2 -1 5 4 2 5 6 1 1 3 -1 2 -8 1 -5 -3 -5 -7 -3 1 -1 2 -4 -1 -11 -10 -7 -2 -33 -18 -17 -15 -12 -3 -13 -5 -29 -3 -9 -2 -8 2 -8 -2 -17 3 -26 -9 -8 1 -18 7 -11 1 -39 1 -13 -6 -20 3 -26 -8 -14 4 -27 3 -6 -5 -5 -15 -10 -11 -3 -12 -9 -9 -5 -14 1 -10 -2 -2 -6 0"}],
+["trail","Coombs Creek Trail",[32.76771,-96.82303],"A quiet creekside path past the hills and handsome homes of Kessler Park and Stevens Park.",{"e":[32.7442,-96.86268],"m":"About 3.5 miles one way","a":"North end, near Beckley Avenue","b":"South end, in west Oak Cliff","t":"M-362 362l-1 1M-244 254l1 -5 3 -1M-201 232l1 0M-197 232l0 1M-159 232l3 -2 9 1M-316 301l-1 1M-134 223l-23 3 -3 7 -5 -1 -3 -4 -7 -2 -13 1 -10 6 -10 -4 -7 0 -16 9 -15 18 -19 5 -14 20 -6 0 -7 -6 -2 7 -6 8 -15 11 -7 1 -11 5 -11 18 -12 1 -5 4 -3 7 -1 12 2 20 -1 16"}],
+["trail","Bachman Lake loop",[32.84727,-96.87177],"An easy lake loop with planes coming in low over the water to Love Field.",{"m":"About 3 miles around","a":"West side of the lake","t":"M-405 -318l4 0 17 -18 6 -10 2 -11 10 -11 13 -9 10 -18 8 -8 10 -4 -4 -5 -7 -1 -16 10 -10 11 -4 3 -1 6 -11 7 -8 8 -10 -1 -22 4 -5 -1 -7 7 0 3 9 21 -2 0 -1 1 7 8 5 0 3 5 4 3"}],
+["hood","Bishop Arts District",[32.7493,-96.8279],"Independent shops, bookstores, pie and patios on a few walkable blocks. The streetcar from Union Station stops here.",{}],
+["hood","Kessler Park",[32.7672,-96.8303],"Winding, hilly streets with 1920s homes and big trees. Pairs well with the Coombs Creek Trail.",{}],
+["hood","Swiss Avenue Historic District",[32.8075,-96.7633],"Grand early-1900s mansions on a wide, tree-lined avenue. Westlake Brewing's social run follows Swiss Avenue too.",{}],
+["hood","Highland Park and Lakeside Drive",[32.8278,-96.8019],"Turtle Creek, stone bridges, landscaped banks and some of the grandest houses in Texas.",{}],
+["busy","Deep Ellum",[32.7842,-96.7859],"Murals, live music, bars and barbecue. Quiet by day and packed on weekend nights.",{}],
+["busy","West Village and Uptown",[32.8083,-96.7967],"Shops, cafés and patios. The free M-Line Trolley runs from here down McKinney Avenue toward the Arts District.",{}],
+["busy","AT&T Discovery District and Main Street",[32.7791,-96.7994],"Downtown plaza with a giant video wall and food hall. The 30-foot Giant Eyeball sculpture is a few minutes away on Main Street.",{}],
+["busy","Dallas Farmers Market",[32.7777,-96.7896],"A food hall you can visit any day, plus an open-air market of local growers. Weekends are the time to go.",{}],
+["busy","NorthPark Center",[32.8685,-96.7736],"A polished mall with serious modern sculpture on display. Good for a rainy day, and where the Sunday language exchange meets.",{}],
+["busy","Knox Street",[32.8222,-96.7865],"Smart shops, restaurants and coffee right beside the Katy Trail.",{}],
+["busy","Lowest Greenville",[32.8146,-96.7702],"A lively strip of restaurants, bars and coffee shops with old houses all around.",{}],
+["sight","Fair Park",[32.7808,-96.7609],"One of the country's great collections of 1930s Art Deco buildings, with murals, statues and a long reflecting pool. Very quiet outside events.",{}],
+["sight","Dealey Plaza",[32.7785,-96.8086],"The site of the Kennedy assassination, and the edge of the historic West End.",{}],
+["sight","Dallas Museum of Art",[32.7873,-96.8005],"Free general admission, with a ticket from the website or front desk. Open Wednesday to Sunday, 11 am–5 pm.",{}],
+["sight","Lake Cliff Park",[32.7561,-96.8192],"A small lake with a rose garden and skyline glimpses, on the way to Bishop Arts.",{}],
+["sight","Klyde Warren Park and the Arts District",[32.7898,-96.8012],"A lively park built over a freeway, with food trucks, free games and striking buildings all around.",{}],
+["sight","Turtle Creek Park",[32.8087,-96.8043],"Creekside lawns and big old trees, a short walk from the Katy Trail.",{}],
+["sight","Ronald Kirk Pedestrian Bridge",[32.7809,-96.8226],"A car-free bridge over the Trinity beside the white Calatrava arch. Come at sunset for the skyline. November Project's Tuesday runs start here.",{}],
+["sight","Dallas Arboretum",[32.8232,-96.7169],"Beautiful gardens on White Rock Lake. Open daily 9 am–5 pm with paid tickets. January is its quiet season for flowers, and it is a bus ride or a long walk from rail.",{}],
+["far","Downtown Plano",[33.0217,-96.7006],"Brick streets, old storefronts and restaurants right at the station. The easiest trip on this list.",{"h":"DART rail stops right there."}],
+["far","Mustangs of Las Colinas",[32.8706,-96.9388],"Nine larger-than-life bronze horses galloping through water, with the Mandalay Canal walk nearby.",{"h":"About a third of a mile from Las Colinas Urban Center station."}],
+["far","Fort Worth Water Gardens",[32.7479,-97.3267],"A dramatic concrete canyon of cascading water that you can walk down into. Free. Sundance Square is a short walk away.",{"h":"Take the Trinity Railway Express to Fort Worth Central Station, then walk. No regular Sunday trains."}],
+["far","Fort Worth Stockyards",[32.7887,-97.3465],"Old West streets, saloons and a longhorn cattle drive, usually twice a day. Check the times first.",{"h":"Take the Trinity Railway Express to Fort Worth Central Station, then a bus north. No regular Sunday trains."}],
+["far","Historic Downtown Grapevine",[32.9333,-97.0769],"A long, pretty Main Street of old shops and winery tasting rooms.",{"h":"Take the TEXRail train to Grapevine–Main Street. It meets DART trains at DFW Airport."}],
+["far","Denton Courthouse Square",[33.2152,-97.133],"A grand 1890s courthouse ringed by record stores, a huge used bookstore and music venues.",{"h":"Take DART to Trinity Mills, then the A-train to Downtown Denton. Check which days it runs."}],
+["far","Dinosaur Valley State Park",[32.2542,-97.8111],"Real dinosaur footprints in a clear riverbed, with wooded hills all around. The most stunning one here. Reserve a day pass, and call first: high water can hide the tracks.",{"h":"You need a car, about an hour and a half each way."}]
+].map(([c,n,ll,x,o])=>{const g=at(ll),k=SN.map(s=>[Math.hypot(s[1]-g[0],s[2]-g[1]),s[0]]).sort((a,b)=>a[0]-b[0])[0];return{c,n,ll,x,...o,g,r:k[0],st:k[1]}});
+const PO=Object.keys(PC).flatMap(c=>c=='far'?PL.filter(p=>p.c==c):PL.filter(p=>p.c==c).sort((a,b)=>a.r-b.r));
+const PKEY='dallas-places';let VS=new Set();try{VS=new Set(JSON.parse(localStorage.getItem(PKEY)||'[]'))}catch{}
+const been=()=>{const n=PL.filter(p=>VS.has(p.n)).length;return`${n} of ${PL.length} places visited`};
+const am=(ll,q,t)=>`<a class="map" href="https://maps.apple.com/?ll=${ll.join(',')}&amp;q=${encodeURIComponent(q)}" target="_blank" rel="noopener" aria-label="Open ${esc(q)} in Apple Maps">${t}</a>`;
+const links=p=>p.c!='trail'?am(p.ll,p.n,'Apple Maps'):p.e?am(p.ll,p.n+' start','Start in Apple Maps')+' '+am(p.e,p.n+' end','End in Apple Maps'):am(p.ll,p.n+' starting point','Starting point in Apple Maps');
+const rail=p=>p.h||`${p.c=='trail'?'Starts ':''}${p.r<1?mi(p.r):p.r.toFixed(1)+' miles'} from ${p.st}${/ Station$/.test(p.st)?'':SC.includes(p.st)?' streetcar stop':' station'}`;
+const ends=p=>p.c!='trail'?'':`<p class="d">${p.m}. ${p.e?`Start: ${esc(p.a)}. End: ${esc(p.b)}.`:`Good place to start: ${esc(p.a)}.`}</p>`;
+const shown=()=>PO.filter(p=>(S.pc=='all'||p.c==S.pc)&&!(S.todo&&VS.has(p.n)));
+const pathPts=t=>{const o=[];for(const m of t.split('M').slice(1)){const[a,b=''] =m.split('l');let[x,y]=a.trim().split(' ').map(Number);o.push([x/100,y/100]);const q=b.trim().split(' ').map(Number);for(let i=0;i+1<q.length;i+=2){x+=q[i];y+=q[i+1];o.push([x/100,y/100])}}return o};
+const placesView=()=>{const f=shown();if(!f.length)return'<p class="none">You’ve checked off everything here.</p>';
+ return`<div class="mappane" data-d="places"></div>`+Object.keys(PC).map(c=>{const r=f.filter(p=>p.c==c);return r.length?`<section><h2>${PC[c]}</h2><div>${r.map(p=>`<div class="pl${VS.has(p.n)?' done':''}"><label><input type="checkbox" data-p="${esc(p.n)}"${VS.has(p.n)?' checked':''}><span>${esc(p.n)}</span></label><p>${esc(p.x)}</p>${ends(p)}<p>${esc(rail(p))}</p><p class="go">${links(p)} <button data-see="${esc(p.n)}" aria-label="Show ${esc(p.n)} on the map">Show on the map</button></p></div>`).join('')}</div></section>`:''}).join('')};
+const paintPlaces=(el,how)=>{const v=MV.places||(MV.places={}),f=shown(),w=el.clientWidth-2,h=w<500?360:460,key=w+S.pc;
+ if(how=='all'||v.x==null||v.key!=key){const c=f.filter(p=>how=='all'||S.pc=='far'||p.c!='far');fit(v,(c.length?c:f).flatMap(p=>p.e?[p.g,at(p.e)]:[p.g]),w,h);v.key=key}
+ const px=g=>[(g[0]-v.x)*v.z+w/2,(g[1]-v.y)*v.z+h/2],inside=([x,y])=>x>0&&x<w&&y>0&&y<h,cur=f.find(p=>p.n==v.sel);
+ const pins=[];for(const p of[...f].sort((a,b)=>(b==cur)-(a==cur))){const q=px(p.g),c=pins.find(c=>Math.hypot(c.q[0]-q[0],c.q[1]-q[1])<26);c?c.ps.push(p):pins.push({q,ps:[p]})}
+ const end=cur&&cur.e?px(at(cur.e)):null,sel=cur&&pins.find(c=>c.ps.includes(cur)),vis=pins.filter(c=>inside(c.q)),L=layers(v,w,h,vis.map(c=>c.q).concat(end&&inside(end)?[end]:[])),T=`transform="translate(${w/2-v.x*v.z} ${h/2-v.y*v.z}) scale(${v.z/100})"`;
+ const out=f.filter(p=>!inside(px(p.g))).length;
+ el.innerHTML=`<div class="dmap" style="height:${h}px"><svg width="${w}" height="${h}" aria-hidden="true">${L.base}${f.filter(p=>p.t).map(p=>`<path class="trail${p==cur?' cur':''}" d="${p.t}" ${T}/>`).join('')}${L.names}${L.scale}</svg>${vis.map(c=>`<button class="pin ${c.ps.every(p=>VS.has(p.n))?'gray':new Set(c.ps.map(p=>p.c)).size==1?'c-'+PK[c.ps[0].c]:'mix'}" style="left:${c.q[0].toFixed(1)}px;top:${c.q[1].toFixed(1)}px" data-pin="${esc(c.ps[0].n)}" aria-pressed="${c==sel}" aria-label="${esc(c.ps.map(p=>p.n+(VS.has(p.n)?', visited':'')).join(', '))}">${c==sel&&cur.t?'Start':c.ps.length>1?'×'+c.ps.length:VS.has(c.ps[0].n)?'✓':''}</button>`).join('')}${end&&inside(end)?`<span class="pin endpin" style="left:${end[0].toFixed(1)}px;top:${end[1].toFixed(1)}px">End</span>`:''}</div>
+ <div class="mapbtns"><button data-z="1.6" aria-label="Zoom in">+</button><button data-z="0.625" aria-label="Zoom out">−</button><button data-z="all">Show all places</button></div>
+ ${sel?`<div class="mapsel">${sel.ps.map(p=>`<div class="it"><p><b>${esc(p.n)}</b></p>${ends(p)}<p>${esc(rail(p))}</p><p class="go">${links(p)}${p==cur?'':` <button data-see="${esc(p.n)}">Show ${p.t?'the full trail':'on the map'}</button>`}</p></div>`).join('')}</div>`:''}
+ <p class="mapnote">${sel?'':'Press a pin for details. '}Green lines are the full trails, and blue lines are rail and streetcars.${out?` ${out} ${out==1?'place is':'places are'} outside this view.`:''}</p>`};
+const see=n=>{const p=PL.find(p=>p.n==n),pane=$('list').querySelector('.mappane'),w=pane.clientWidth-2,h=w<500?360:460,v=MV.places;v.sel=n;
+ if(p.t)fit(v,pathPts(p.t),w,h,1);else{v.x=p.g[0];v.y=p.g[1];v.z=p.c=='far'?14:60}
+ repaint(pane);pane.scrollIntoView({block:'start'});[...pane.querySelectorAll('.pin')].find(b=>b.dataset.pin==n)?.focus({preventScroll:true})};
+const repaint=(e,how)=>e.dataset.d=='places'?paintPlaces(e,how):paint(e,how);
+const paintAll=()=>document.querySelectorAll('.mappane').forEach(e=>repaint(e));
 const head=d=>`${W[dow(d)]}<small>January ${d}</small>`;
 const gap=(a,b)=>{if(a.any||b.any)return'';const n=dist(a,b),D=n==null?'':n<.1?', same place':`, ${mi(n)} apart`;const m=Math.round((b.h-a.end)*60),q=a.est?'about ':'';
  return m<0?`<p class="gap tight">These may overlap by ${q}${-m} minutes${D}</p>`:`<p class="gap${m<45?' tight':''}">${m<60?`${q}${m} minutes`:`${q}${+(m/60).toFixed(1)} hour${m==60?'':'s'}`} between${D}${m<45?', so check your travel time':''}</p>`.replace(/>about/,'>About')};
@@ -256,36 +331,41 @@ const many=n=>`${n} ${n==1?'activity':'activities'}`;
 const panel=(w,on)=>{$(w+'-box').hidden=!on;$(w=='ex'?'export':'import').setAttribute('aria-expanded',on)};
 const show=v=>{S.v=v;draw()};
 const hit=e=>(S.c=='all'||e.c==S.c)&&!(S.near&&e.o)&&(!S.q||[e.n,e.p,e.x,C[e.c]].join(' ').toLowerCase().includes(S.q.toLowerCase()));
-const draw=()=>{const plan=S.v=='plan'||S.v=='today',f=E.filter(hit);
+const draw=()=>{const pl=S.v=='places',plan=S.v=='plan'||S.v=='today',f=E.filter(hit);
  const n=days.reduce((a,d)=>a+mine(d).length,0),nd=days.filter(d=>mine(d).length).length,tot=`${n} ${n==1?'activity':'activities'} planned on ${nd} ${nd==1?'day':'days'}`;
  const pd=days.filter(d=>mine(d).length),D=plan&&!pd.includes(S.d)?pd[0]:S.d;
  const on=['jan-'+D,head(D),f.filter(e=>e.d.includes(D)),D];
  const strip=(plan?pd:days).map(d=>[d,d,W[dow(d)].slice(0,3),plan||f.some(e=>e.d.includes(d)),mine(d).length>0,d==D,`${W[dow(d)]}, January ${d}`]);
- $('strip').hidden=S.v=='today'||!strip.length;$('strip').innerHTML=strip.map(([k,a,b,ok,has,now,l])=>`<button data-day="${k}" class="${has?'has':ok?'':'nil'}" aria-pressed="${now}" aria-label="${l}${has?', has plans':''}${ok?'':', no matches'}">${b?`<small>${b}</small>`:''}${a}</button>`).join('');
+ $('strip').hidden=pl||S.v=='today'||!strip.length;$('strip').innerHTML=strip.map(([k,a,b,ok,has,now,l])=>`<button data-day="${k}" class="${has?'has':ok?'':'nil'}" aria-pressed="${now}" aria-label="${l}${has?', has plans':''}${ok?'':', no matches'}">${b?`<small>${b}</small>`:''}${a}</button>`).join('');
  const cur=$('strip').querySelector('[aria-pressed=true]');if(cur)$('strip').scrollLeft=cur.offsetLeft-$('strip').offsetLeft-$('strip').clientWidth/2+cur.offsetWidth/2;
- $('list').innerHTML=S.v=='today'?todayView():plan?planView([D])||EMPTY:block(...on)+(on[2].length?'':`<p class="none">Nothing matches on this day. ${f.length?'Days with a solid outline above have matches.':'Try another activity or a shorter search.'}</p>`);
- $('count').textContent=S.v=='today'?new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):plan?tot:`${many(on[2].length)} on ${W[dow(D)]}, January ${D}`;
- for(const k of['date','plan','today'])$('v-'+k).setAttribute('aria-pressed',S.v==k);for(const b of $('cats').children)b.setAttribute('aria-pressed',b.dataset.c==S.c);
+ $('list').innerHTML=pl?placesView():S.v=='today'?todayView():plan?planView([D])||EMPTY:block(...on)+(on[2].length?'':`<p class="none">Nothing matches on this day. ${f.length?'Days with a solid outline above have matches.':'Try another activity or a shorter search.'}</p>`);
+ $('count').textContent=pl?been():S.v=='today'?new Date().toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):plan?tot:`${many(on[2].length)} on ${W[dow(D)]}, January ${D}`;
+ for(const b of $('pcats').children)b.setAttribute('aria-pressed',b.dataset.c==S.pc);for(const i of['pcats','todo-row'])$(i).hidden=!pl;for(const k of['date','plan','today','places'])$('v-'+k).setAttribute('aria-pressed',S.v==k);for(const b of $('cats').children)b.setAttribute('aria-pressed',b.dataset.c==S.c);
  $('v-plan').textContent=n?`My plan (${n})`:'My plan';
- for(const i of['cats','near-row','q'])$(i).hidden=plan;$('plan-tools').hidden=S.v!='plan';$('export').hidden=!n;if(S.v!='plan'||!n)panel('ex',false);if(S.v!='plan'){panel('im',false);$('im-row').hidden=true}$('ex-code').value=toCode();$('im-add').textContent=n?'Add to my plan':'Import';$('im-swap').hidden=!n;$('bar').hidden=plan||!n;$('bar-text').textContent=tot;
+ for(const i of['cats','near-row','q'])$(i).hidden=plan||pl;$('plan-tools').hidden=S.v!='plan';$('export').hidden=!n;if(S.v!='plan'||!n)panel('ex',false);if(S.v!='plan'){panel('im',false);$('im-row').hidden=true}$('ex-code').value=toCode();$('im-add').textContent=n?'Add to my plan':'Import';$('im-swap').hidden=!n;$('bar').hidden=plan||pl||!n;$('bar-text').textContent=tot;
  for(const a of $('cal').querySelectorAll('a')){const d=+a.hash.slice(5);a.classList.toggle('has',mine(d).length>0);a.classList.toggle('now',S.v=='date'&&d==S.d)}
  paintAll();};
 
-$('list').onclick=e=>{const t=e.target.closest('button[data-map]'),pane=e.target.closest('.mappane');
+$('list').onclick=e=>{const sb=e.target.closest('button[data-see]');if(sb)return see(sb.dataset.see);const t=e.target.closest('button[data-map]'),pane=e.target.closest('.mappane');
  if(t){const d=+t.dataset.map;S.nomap=!S.nomap;draw();$('list').querySelector(`[data-map="${d}"]`).focus({preventScroll:true});return}
  const z=e.target.closest('button[data-z]'),pin=e.target.closest('.pin');
  if(pane&&(z||pin)){const v=MV[pane.dataset.d];if(pin)v.sel=pin.getAttribute('aria-pressed')=='true'?null:pin.dataset.pin;else if(z.dataset.z!='all')v.z=Math.min(400,Math.max(4,v.z*z.dataset.z));
-  paint(pane,z?.dataset.z);const n=pin?[...pane.querySelectorAll('.pin')].find(p=>p.dataset.pin==pin.dataset.pin):pane.querySelector(`[data-z="${z.dataset.z}"]`);n?.focus({preventScroll:true});return}
+  repaint(pane,z?.dataset.z);const n=pin?[...pane.querySelectorAll('.pin')].find(p=>p.dataset.pin==pin.dataset.pin):pane.querySelector(`[data-z="${z.dataset.z}"]`);n?.focus({preventScroll:true});return}
  const b=e.target.closest('button[data-k]');if(!b)return;const k=b.dataset.k,y=b.getBoundingClientRect().top;
  P.has(k)?P.delete(k):P.add(k);save();draw();
  const n=[...$('list').querySelectorAll('button[data-k]')].find(x=>x.dataset.k==k&&!!x.closest('.mappane')==!!pane);if(n){scrollBy({top:n.getBoundingClientRect().top-y,behavior:'instant'});n.focus({preventScroll:true})}};
 let drag=null;
 $('list').addEventListener('pointerdown',e=>{const m=e.target.closest('.dmap');if(!m||e.target.closest('.pin')||e.button)return;const pane=m.parentNode,v=MV[pane.dataset.d];drag={pane,v,x:e.clientX,y:e.clientY,cx:v.x,cy:v.y,box:m.getBoundingClientRect(),far:0};pane.setPointerCapture(e.pointerId)});
-$('list').addEventListener('pointermove',e=>{if(!drag)return;const g=drag,x=e.clientX-g.x,y=e.clientY-g.y;g.far=Math.max(g.far,Math.hypot(x,y));if(g.far<5)return;g.v.x=g.cx-x/g.v.z;g.v.y=g.cy-y/g.v.z;paint(g.pane)});
+$('list').addEventListener('pointermove',e=>{if(!drag)return;const g=drag,x=e.clientX-g.x,y=e.clientY-g.y;g.far=Math.max(g.far,Math.hypot(x,y));if(g.far<5)return;g.v.x=g.cx-x/g.v.z;g.v.y=g.cy-y/g.v.z;repaint(g.pane)});
 $('list').addEventListener('pointerup',e=>{const g=drag;drag=null;if(!g||g.far>=5)return; // a tap centers the map there
- g.v.x+=(e.clientX-g.box.left-g.box.width/2)/g.v.z;g.v.y+=(e.clientY-g.box.top-g.box.height/2)/g.v.z;paint(g.pane)});
+ g.v.x+=(e.clientX-g.box.left-g.box.width/2)/g.v.z;g.v.y+=(e.clientY-g.box.top-g.box.height/2)/g.v.z;repaint(g.pane)});
 $('list').addEventListener('pointercancel',()=>{drag=null});
 let lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!=lastW){lastW=innerWidth;paintAll()}});
+$('list').onchange=e=>{const n=e.target.dataset.p;if(!n)return;e.target.checked?VS.add(n):VS.delete(n);try{localStorage.setItem(PKEY,JSON.stringify([...VS]))}catch{}
+ const y=e.target.getBoundingClientRect().top;draw();const b=[...$('list').querySelectorAll('input[data-p]')].find(i=>i.dataset.p==n);if(b){scrollBy({top:b.getBoundingClientRect().top-y,behavior:'instant'});b.focus({preventScroll:true})}};
+$('pcats').innerHTML=[['all','All places'],...Object.entries(PC)].map(([k,n])=>`<button data-c="${k}">${n}</button>`).join('');
+$('pcats').onclick=e=>{const b=e.target.closest('button');if(b){S.pc=b.dataset.c;if(MV.places)MV.places.sel=null;draw()}};
+$('todo').onchange=e=>{S.todo=e.target.checked;draw()};$('v-places').onclick=()=>show('places');
 $('v-plan').onclick=()=>show('plan');$('v-today').onclick=()=>show('today');
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S.v=='today')draw()}); // the day may have changed
 $('bar-go').onclick=()=>{show('plan');$('v-plan').scrollIntoView();$('v-plan').focus({preventScroll:true})};
@@ -306,7 +386,7 @@ $('cats').onclick=e=>{const b=e.target.closest('button');if(b){S.c=b.dataset.c;d
 $('q').oninput=e=>{S.q=e.target.value.trim();draw()};$('near').onchange=e=>{S.near=e.target.checked;draw()};
 $('cal').onclick=e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();S.v='date';S.d=+a.hash.slice(5);draw();$('strip').scrollIntoView();$('strip').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
 $('strip').onclick=e=>{const b=e.target.closest('button');if(!b)return;S.d=+b.dataset.day;draw();$('strip').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
-const start=()=>{const h=+(location.hash.match(/^#jan-(\d+)$/)||[])[1],t=today();S.d=days.includes(h)?h:days.includes(t)?t:6;draw()};
+const start=()=>{const h=+(location.hash.match(/^#jan-(\d+)$/)||[])[1],t=today();S.d=days.includes(h)?h:days.includes(t)?t:6;if(location.hash=='#places')S.v='places';else if(h&&S.v=='places')S.v='date';draw()};
 start();addEventListener('hashchange',start);
 }
 </script>

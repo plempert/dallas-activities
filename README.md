@@ -4,6 +4,7 @@ Things to join in Dallas, January 6–27, 2027: group runs, walks, volunteering,
 
 - Plan one day at a time. Events that overlap your picks gray out.
 - See each day's events on a map, with distances from your picks.
+- Check off trails, neighborhoods and sights to visit, with full trail paths on a map.
 - Export your plan as a short code and import it on another device.
 
 Open it at [plempert.github.io/dallas-activities](https://plempert.github.io/dallas-activities/).
